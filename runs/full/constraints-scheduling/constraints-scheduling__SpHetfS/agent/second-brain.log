@@ -1,0 +1,126 @@
+2026-12-21 23:42:28,382 INFO    kernel.lifecycle: agent: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: anthropic: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: auto_approve: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: backups: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: browse: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: browser: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: chat: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: code: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: codex: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: console: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: conversations: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: database: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: decision: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: explorer: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: file_tracker: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: http: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: llm: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: mcp: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: memory: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: models: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: openai_compat: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: prompt: found in bundled; the validator trusts it
+2026-12-21 23:42:28,383 INFO    kernel.lifecycle: push: found in bundled; the validator trusts it
+2026-12-21 23:42:28,384 INFO    kernel.lifecycle: skills: found in bundled; the validator trusts it
+2026-12-21 23:42:28,384 INFO    kernel.lifecycle: subagents: found in bundled; the validator trusts it
+2026-12-21 23:42:28,384 INFO    kernel.lifecycle: timekeeper: found in bundled; the validator trusts it
+2026-12-21 23:42:28,384 INFO    kernel.lifecycle: tools: found in bundled; the validator trusts it
+2026-12-21 23:42:28,384 INFO    kernel.lifecycle: typesafe_compat: found in bundled; the validator trusts it
+2026-12-21 23:42:28,384 INFO    kernel.lifecycle: viewer: found in bundled; the validator trusts it
+2026-12-21 23:42:28,384 INFO    kernel.lifecycle: voice: found in bundled; the validator trusts it
+2026-12-21 23:42:28,384 INFO    kernel.lifecycle: web: found in bundled; the validator trusts it
+2026-12-21 23:42:28,384 INFO    kernel.lifecycle: whisper_compat: found in bundled; the validator trusts it
+2026-12-21 23:42:28,406 INFO    kernel.installs: anthropic: installed
+2026-12-21 23:42:28,407 INFO    kernel.boxes: loaded anthropic (inline, bundled)
+2026-12-21 23:42:28,423 INFO    kernel.installs: auto_approve: installed
+2026-12-21 23:42:28,424 INFO    kernel.boxes: loaded auto_approve (inline, bundled)
+2026-12-21 23:42:28,431 INFO    kernel.installs: code: installed
+2026-12-21 23:42:28,431 INFO    kernel.boxes: loaded code (inline, bundled)
+2026-12-21 23:42:28,449 INFO    kernel.installs: codex: installed
+2026-12-21 23:42:28,449 INFO    kernel.boxes: loaded codex (inline, bundled)
+2026-12-21 23:42:28,462 INFO    kernel.installs: database: installed
+2026-12-21 23:42:28,467 INFO    kernel.boxes: loaded database (inline, bundled)
+2026-12-21 23:42:28,489 INFO    kernel.installs: conversations: installed
+2026-12-21 23:42:28,490 INFO    kernel.boxes: loaded conversations (inline, bundled)
+2026-12-21 23:42:28,510 INFO    kernel.installs: backups: installed
+2026-12-21 23:42:28,511 INFO    kernel.boxes: loaded backups (inline, bundled)
+2026-12-21 23:42:28,524 INFO    kernel.installs: explorer: installed
+2026-12-21 23:42:28,524 INFO    kernel.boxes: loaded explorer (inline, bundled)
+2026-12-21 23:42:28,534 INFO    kernel.installs: file_tracker: installed
+2026-12-21 23:42:28,535 INFO    kernel.boxes: loaded file_tracker (inline, bundled)
+2026-12-21 23:42:28,572 INFO    kernel.installs: mcp: installed
+2026-12-21 23:42:28,573 INFO    kernel.boxes: loaded mcp (inline, bundled)
+2026-12-21 23:42:28,582 INFO    kernel.installs: memory: installed
+2026-12-21 23:42:28,582 INFO    kernel.boxes: loaded memory (inline, bundled)
+2026-12-21 23:42:28,594 INFO    kernel.installs: models: installed
+2026-12-21 23:42:28,595 INFO    kernel.boxes: loaded models (inline, bundled)
+2026-12-21 23:42:28,611 INFO    kernel.installs: decision: installed
+2026-12-21 23:42:28,612 INFO    kernel.boxes: loaded decision (inline, bundled)
+2026-12-21 23:42:28,629 INFO    kernel.installs: llm: installed
+2026-12-21 23:42:28,631 INFO    kernel.boxes: loaded llm (inline, bundled)
+2026-12-21 23:42:28,644 INFO    kernel.installs: openai_compat: installed
+2026-12-21 23:42:28,645 INFO    kernel.boxes: loaded openai_compat (inline, bundled)
+2026-12-21 23:42:28,654 INFO    kernel.installs: prompt: installed
+2026-12-21 23:42:28,655 INFO    kernel.boxes: loaded prompt (inline, bundled)
+2026-12-21 23:42:28,680 INFO    kernel.installs: agent: installed
+2026-12-21 23:42:28,681 INFO    kernel.boxes: loaded agent (inline, bundled)
+2026-12-21 23:42:28,710 INFO    kernel.installs: chat: installed
+2026-12-21 23:42:28,711 INFO    kernel.boxes: loaded chat (inline, bundled)
+2026-12-21 23:42:28,727 INFO    kernel.installs: push: installed
+2026-12-21 23:42:28,729 INFO    kernel.boxes: loaded push (inline, bundled)
+2026-12-21 23:42:28,739 INFO    kernel.installs: skills: installed
+2026-12-21 23:42:28,743 INFO    kernel.boxes: loaded skills (inline, bundled)
+2026-12-21 23:42:28,759 INFO    kernel.installs: subagents: installed
+2026-12-21 23:42:28,760 INFO    kernel.boxes: loaded subagents (inline, bundled)
+2026-12-21 23:42:28,780 INFO    kernel.installs: timekeeper: installed
+2026-12-21 23:42:28,781 INFO    kernel.boxes: loaded timekeeper (inline, bundled)
+2026-12-21 23:42:28,813 INFO    kernel.installs: tools: installed
+2026-12-21 23:42:28,814 INFO    kernel.boxes: loaded tools (inline, bundled)
+2026-12-21 23:42:28,824 INFO    kernel.installs: typesafe_compat: installed
+2026-12-21 23:42:28,824 INFO    kernel.boxes: loaded typesafe_compat (inline, bundled)
+2026-12-21 23:42:28,833 INFO    kernel.installs: viewer: installed
+2026-12-21 23:42:28,833 INFO    kernel.boxes: loaded viewer (inline, bundled)
+2026-12-21 23:42:28,840 INFO    kernel.installs: voice: installed
+2026-12-21 23:42:28,841 INFO    kernel.boxes: loaded voice (inline, bundled)
+2026-12-21 23:42:28,850 INFO    kernel.installs: whisper_compat: installed
+2026-12-21 23:42:28,850 INFO    kernel.boxes: loaded whisper_compat (inline, bundled)
+2026-12-21 23:42:28,861 INFO    kernel.run: started; 27 plugin(s) active
+2026-12-21 23:42:40,727 INFO    plugin.auto_approve: auto: the section for fs.write said allow to fs.write for script:code: no warning reached 0.6 (harm 0.06, starts 0.02, own_work 0.16, settings 0.26; caution normal)
+2026-12-21 23:42:40,735 INFO    box.script.code: Traceback (most recent call last):
+2026-12-21 23:42:40,735 INFO    box.script.code:   File "/opt/second-brain/app/kernel/sandbox.py", line 367, in serve
+2026-12-21 23:42:40,736 INFO    box.script.code:     "value": invoke(self, msg["method"], msg.get("args") or [], msg.get("kwargs") or {},
+2026-12-21 23:42:40,736 INFO    box.script.code:              ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-21 23:42:40,736 INFO    box.script.code:                     msg.get("caller") or "kernel", msg.get("tags"))})
+2026-12-21 23:42:40,736 INFO    box.script.code:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-21 23:42:40,736 INFO    box.script.code:   File "/opt/second-brain/app/kernel/sandbox.py", line 174, in invoke
+2026-12-21 23:42:40,736 INFO    box.script.code:     return _invoke(box, method, args, kwargs)
+2026-12-21 23:42:40,736 INFO    box.script.code:   File "/opt/second-brain/app/kernel/sandbox.py", line 199, in _invoke
+2026-12-21 23:42:40,737 INFO    box.script.code:     value = fn(box.sdk, *args, **kwargs)
+2026-12-21 23:42:40,737 INFO    box.script.code:   File "/opt/second-brain/data/temp/code_y7udhd7w/code.py", line 11, in main
+2026-12-21 23:42:40,737 INFO    box.script.code:     _result = print(sdk.proc.run(['ls', '-l', '/app']).stdout)
+2026-12-21 23:42:40,737 INFO    box.script.code:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-21 23:42:40,737 INFO    box.script.code: AttributeError: 'dict' object has no attribute 'stdout'
+2026-12-21 23:42:40,737 INFO    box.script.code: printed before the error:
+2026-12-21 23:42:40,737 INFO    box.script.code: BEGIN:VCALENDAR
+2026-12-21 23:42:40,737 INFO    box.script.code: VERSION:2.0
+2026-12-21 23:42:40,737 INFO    box.script.code: PRODID:-//Second Brain//Meeting Scheduler//EN
+2026-12-21 23:42:40,737 INFO    box.script.code: CALSCALE:GREGORIAN
+2026-12-21 23:42:40,737 INFO    box.script.code: METHOD:PUBLISH
+2026-12-21 23:42:40,737 INFO    box.script.code: BEGIN:VEVENT
+2026-12-21 23:42:40,737 INFO    box.script.code: UID:team-planning-meeting@example.com
+2026-12-21 23:42:40,737 INFO    box.script.code: DTSTAMP:20240114T000000Z
+2026-12-21 23:42:40,737 INFO    box.script.code: DTSTART:20240117T110000Z
+2026-12-21 23:42:40,737 INFO    box.script.code: DTEND:20240117T120000Z
+2026-12-21 23:42:40,737 INFO    box.script.code: SUMMARY:Team Planning Meeting
+2026-12-21 23:42:40,737 INFO    box.script.code: DESCRIPTION:1-hour planning meeting for Alice\, Bob\, and Carol.
+2026-12-21 23:42:40,737 INFO    box.script.code: LOCATION:Conference Room A
+2026-12-21 23:42:40,738 INFO    box.script.code: STATUS:CONFIRMED
+2026-12-21 23:42:40,738 INFO    box.script.code: ORGANIZER;CN=Second Brain:mailto:organizer@example.com
+2026-12-21 23:42:40,738 INFO    box.script.code: ATTENDEE;CN=Alice;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:alice@example.com
+2026-12-21 23:42:40,738 INFO    box.script.code: ATTENDEE;CN=Bob;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:bob@example.com
+2026-12-21 23:42:40,738 INFO    box.script.code: ATTENDEE;CN=Carol;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:carol@example.com
+2026-12-21 23:42:40,738 INFO    box.script.code: END:VEVENT
+2026-12-21 23:42:40,738 INFO    box.script.code: END:VCALENDAR
+2026-12-21 23:42:40,738 INFO    box.script.code: 
+2026-12-21 23:42:40,738 INFO    box.script.code: 
+2026-12-21 23:42:42,394 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for script:code: no warning reached 0.6 (harm 0.06, hidden 0.03, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.02, sends 0.02, publishes 0.03, downloads 0.02, later 0.03, money 0.05; caution normal)

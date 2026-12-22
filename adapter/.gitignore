@@ -1,0 +1,7 @@
+.venv/
+cache/
+data/
+jobs/
+__pycache__/
+*.pyc
+desktop.ini

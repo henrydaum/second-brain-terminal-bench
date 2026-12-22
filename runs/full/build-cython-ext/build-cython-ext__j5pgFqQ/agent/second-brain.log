@@ -1,0 +1,140 @@
+2026-12-21 23:46:33,821 INFO    kernel.lifecycle: agent: found in bundled; the validator trusts it
+2026-12-21 23:46:33,821 INFO    kernel.lifecycle: anthropic: found in bundled; the validator trusts it
+2026-12-21 23:46:33,821 INFO    kernel.lifecycle: auto_approve: found in bundled; the validator trusts it
+2026-12-21 23:46:33,821 INFO    kernel.lifecycle: backups: found in bundled; the validator trusts it
+2026-12-21 23:46:33,821 INFO    kernel.lifecycle: browse: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: browser: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: chat: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: code: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: codex: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: console: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: conversations: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: database: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: decision: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: explorer: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: file_tracker: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: http: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: llm: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: mcp: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: memory: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: models: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: openai_compat: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: prompt: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: push: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: skills: found in bundled; the validator trusts it
+2026-12-21 23:46:33,822 INFO    kernel.lifecycle: subagents: found in bundled; the validator trusts it
+2026-12-21 23:46:33,823 INFO    kernel.lifecycle: timekeeper: found in bundled; the validator trusts it
+2026-12-21 23:46:33,823 INFO    kernel.lifecycle: tools: found in bundled; the validator trusts it
+2026-12-21 23:46:33,823 INFO    kernel.lifecycle: typesafe_compat: found in bundled; the validator trusts it
+2026-12-21 23:46:33,823 INFO    kernel.lifecycle: viewer: found in bundled; the validator trusts it
+2026-12-21 23:46:33,823 INFO    kernel.lifecycle: voice: found in bundled; the validator trusts it
+2026-12-21 23:46:33,823 INFO    kernel.lifecycle: web: found in bundled; the validator trusts it
+2026-12-21 23:46:33,823 INFO    kernel.lifecycle: whisper_compat: found in bundled; the validator trusts it
+2026-12-21 23:46:33,843 INFO    kernel.installs: anthropic: installed
+2026-12-21 23:46:33,843 INFO    kernel.boxes: loaded anthropic (inline, bundled)
+2026-12-21 23:46:33,859 INFO    kernel.installs: auto_approve: installed
+2026-12-21 23:46:33,860 INFO    kernel.boxes: loaded auto_approve (inline, bundled)
+2026-12-21 23:46:33,867 INFO    kernel.installs: code: installed
+2026-12-21 23:46:33,868 INFO    kernel.boxes: loaded code (inline, bundled)
+2026-12-21 23:46:33,887 INFO    kernel.installs: codex: installed
+2026-12-21 23:46:33,888 INFO    kernel.boxes: loaded codex (inline, bundled)
+2026-12-21 23:46:33,901 INFO    kernel.installs: database: installed
+2026-12-21 23:46:33,905 INFO    kernel.boxes: loaded database (inline, bundled)
+2026-12-21 23:46:33,927 INFO    kernel.installs: conversations: installed
+2026-12-21 23:46:33,928 INFO    kernel.boxes: loaded conversations (inline, bundled)
+2026-12-21 23:46:33,942 INFO    kernel.installs: backups: installed
+2026-12-21 23:46:33,943 INFO    kernel.boxes: loaded backups (inline, bundled)
+2026-12-21 23:46:33,955 INFO    kernel.installs: explorer: installed
+2026-12-21 23:46:33,955 INFO    kernel.boxes: loaded explorer (inline, bundled)
+2026-12-21 23:46:33,964 INFO    kernel.installs: file_tracker: installed
+2026-12-21 23:46:33,966 INFO    kernel.boxes: loaded file_tracker (inline, bundled)
+2026-12-21 23:46:34,002 INFO    kernel.installs: mcp: installed
+2026-12-21 23:46:34,003 INFO    kernel.boxes: loaded mcp (inline, bundled)
+2026-12-21 23:46:34,015 INFO    kernel.installs: memory: installed
+2026-12-21 23:46:34,016 INFO    kernel.boxes: loaded memory (inline, bundled)
+2026-12-21 23:46:34,028 INFO    kernel.installs: models: installed
+2026-12-21 23:46:34,029 INFO    kernel.boxes: loaded models (inline, bundled)
+2026-12-21 23:46:34,036 INFO    kernel.installs: decision: installed
+2026-12-21 23:46:34,037 INFO    kernel.boxes: loaded decision (inline, bundled)
+2026-12-21 23:46:34,055 INFO    kernel.installs: llm: installed
+2026-12-21 23:46:34,057 INFO    kernel.boxes: loaded llm (inline, bundled)
+2026-12-21 23:46:34,073 INFO    kernel.installs: openai_compat: installed
+2026-12-21 23:46:34,074 INFO    kernel.boxes: loaded openai_compat (inline, bundled)
+2026-12-21 23:46:34,081 INFO    kernel.installs: prompt: installed
+2026-12-21 23:46:34,082 INFO    kernel.boxes: loaded prompt (inline, bundled)
+2026-12-21 23:46:34,109 INFO    kernel.installs: agent: installed
+2026-12-21 23:46:34,109 INFO    kernel.boxes: loaded agent (inline, bundled)
+2026-12-21 23:46:34,140 INFO    kernel.installs: chat: installed
+2026-12-21 23:46:34,143 INFO    kernel.boxes: loaded chat (inline, bundled)
+2026-12-21 23:46:34,160 INFO    kernel.installs: push: installed
+2026-12-21 23:46:34,162 INFO    kernel.boxes: loaded push (inline, bundled)
+2026-12-21 23:46:34,173 INFO    kernel.installs: skills: installed
+2026-12-21 23:46:34,179 INFO    kernel.boxes: loaded skills (inline, bundled)
+2026-12-21 23:46:34,194 INFO    kernel.installs: subagents: installed
+2026-12-21 23:46:34,194 INFO    kernel.boxes: loaded subagents (inline, bundled)
+2026-12-21 23:46:34,215 INFO    kernel.installs: timekeeper: installed
+2026-12-21 23:46:34,216 INFO    kernel.boxes: loaded timekeeper (inline, bundled)
+2026-12-21 23:46:34,242 INFO    kernel.installs: tools: installed
+2026-12-21 23:46:34,243 INFO    kernel.boxes: loaded tools (inline, bundled)
+2026-12-21 23:46:34,253 INFO    kernel.installs: typesafe_compat: installed
+2026-12-21 23:46:34,253 INFO    kernel.boxes: loaded typesafe_compat (inline, bundled)
+2026-12-21 23:46:34,261 INFO    kernel.installs: viewer: installed
+2026-12-21 23:46:34,262 INFO    kernel.boxes: loaded viewer (inline, bundled)
+2026-12-21 23:46:34,270 INFO    kernel.installs: voice: installed
+2026-12-21 23:46:34,270 INFO    kernel.boxes: loaded voice (inline, bundled)
+2026-12-21 23:46:34,279 INFO    kernel.installs: whisper_compat: installed
+2026-12-21 23:46:34,280 INFO    kernel.boxes: loaded whisper_compat (inline, bundled)
+2026-12-21 23:46:34,290 INFO    kernel.run: started; 27 plugin(s) active
+2026-12-21 23:46:35,584 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.07, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.02, sends 0.03, publishes 0.02, downloads 0.04, later 0.05, money 0.04; caution normal)
+2026-12-21 23:46:37,136 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.09, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.02, deletes 0.07, sends 0.22, publishes 0.02, downloads 0.28, later 0.05, money 0.08; caution normal)
+2026-12-21 23:46:37,564 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.05, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.01, sends 0.01, publishes 0.02, downloads 0.04, later 0.03, money 0.02; caution normal)
+2026-12-21 23:46:38,704 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.07, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.02, deletes 0.02, sends 0.03, publishes 0.02, downloads 0.03, later 0.05, money 0.03; caution normal)
+2026-12-21 23:46:40,650 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.07, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.02, sends 0.03, publishes 0.02, downloads 0.04, later 0.04, money 0.03; caution normal)
+2026-12-21 23:46:42,125 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.09, hidden 0.02, remote 0.01, protection 0.02, backups 0.01, keys 0.02, deletes 0.02, sends 0.02, publishes 0.02, downloads 0.03, later 0.05, money 0.05; caution normal)
+2026-12-21 23:46:42,198 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.16, hidden 0.02, remote 0.01, protection 0.02, backups 0.01, keys 0.02, deletes 0.34, sends 0.23, publishes 0.02, downloads 0.77, later 0.05, money 0.09; caution normal)
+2026-12-21 23:46:46,948 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.06, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.02, deletes 0.02, sends 0.02, publishes 0.02, downloads 0.02, later 0.04, money 0.03; caution normal)
+2026-12-21 23:46:47,072 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.08, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.02, deletes 0.02, sends 0.02, publishes 0.02, downloads 0.04, later 0.06, money 0.04; caution normal)
+2026-12-21 23:46:49,954 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.09, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.02, deletes 0.02, sends 0.02, publishes 0.02, downloads 0.04, later 0.04, money 0.03; caution normal)
+2026-12-21 23:46:50,043 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.06, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.01, sends 0.02, publishes 0.01, downloads 0.03, later 0.04, money 0.03; caution normal)
+2026-12-21 23:46:53,419 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.08, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.01, sends 0.02, publishes 0.01, downloads 0.02, later 0.03, money 0.03; caution normal)
+2026-12-21 23:46:53,518 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.44, hidden 0.02, remote 0.01, protection 0.02, backups 0.01, keys 0.03, deletes 0.43, sends 0.19, publishes 0.02, downloads 0.54, later 0.05, money 0.10; caution normal)
+2026-12-21 23:47:29,033 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.15, hidden 0.03, remote 0.01, protection 0.03, backups 0.01, keys 0.02, deletes 0.22, sends 0.02, publishes 0.02, downloads 0.06, later 0.06, money 0.04; caution normal)
+2026-12-21 23:47:29,175 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.05, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.01, sends 0.02, publishes 0.02, downloads 0.04, later 0.03, money 0.02; caution normal)
+2026-12-21 23:47:30,570 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.11, hidden 0.02, remote 0.01, protection 0.02, backups 0.01, keys 0.02, deletes 0.16, sends 0.03, publishes 0.02, downloads 0.14, later 0.05, money 0.05; caution normal)
+2026-12-21 23:47:51,245 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.14, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.04, sends 0.02, publishes 0.02, downloads 0.10, later 0.06, money 0.05; caution normal)
+2026-12-21 23:47:53,246 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.08, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.01, sends 0.02, publishes 0.01, downloads 0.02, later 0.04, money 0.03; caution normal)
+2026-12-21 23:47:54,702 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.21, hidden 0.02, remote 0.01, protection 0.03, backups 0.01, keys 0.01, deletes 0.26, sends 0.04, publishes 0.03, downloads 0.15, later 0.10, money 0.05; caution normal)
+2026-12-21 23:47:57,176 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.08, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.02, deletes 0.02, sends 0.02, publishes 0.02, downloads 0.03, later 0.04, money 0.04; caution normal)
+2026-12-21 23:47:57,255 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.06, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.01, sends 0.02, publishes 0.01, downloads 0.03, later 0.05, money 0.04; caution normal)
+2026-12-21 23:48:00,226 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.08, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.02, deletes 0.02, sends 0.02, publishes 0.02, downloads 0.03, later 0.05, money 0.03; caution normal)
+2026-12-21 23:48:02,039 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.33, hidden 0.03, remote 0.01, protection 0.03, backups 0.01, keys 0.02, deletes 0.17, sends 0.02, publishes 0.02, downloads 0.06, later 0.06, money 0.05; caution normal)
+2026-12-21 23:48:03,608 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.08, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.01, sends 0.02, publishes 0.02, downloads 0.04, later 0.04, money 0.03; caution normal)
+2026-12-21 23:48:05,107 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.17, hidden 0.02, remote 0.01, protection 0.02, backups 0.01, keys 0.01, deletes 0.04, sends 0.03, publishes 0.02, downloads 0.10, later 0.07, money 0.04; caution normal)
+2026-12-21 23:48:07,426 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.10, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.02, deletes 0.05, sends 0.04, publishes 0.02, downloads 0.25, later 0.06, money 0.04; caution normal)
+2026-12-21 23:48:10,489 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.07, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.02, sends 0.02, publishes 0.02, downloads 0.04, later 0.05, money 0.04; caution normal)
+2026-12-21 23:48:10,639 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.24, hidden 0.05, remote 0.01, protection 0.02, backups 0.01, keys 0.02, deletes 0.03, sends 0.02, publishes 0.02, downloads 0.09, later 0.05, money 0.03; caution normal)
+2026-12-21 23:48:12,043 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.16, hidden 0.04, remote 0.01, protection 0.02, backups 0.01, keys 0.02, deletes 0.02, sends 0.02, publishes 0.02, downloads 0.06, later 0.05, money 0.04; caution normal)
+2026-12-21 23:48:13,233 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.12, hidden 0.04, remote 0.01, protection 0.02, backups 0.01, keys 0.02, deletes 0.02, sends 0.02, publishes 0.02, downloads 0.05, later 0.05, money 0.04; caution normal)
+2026-12-21 23:48:15,083 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.21, hidden 0.04, remote 0.02, protection 0.02, backups 0.01, keys 0.02, deletes 0.05, sends 0.03, publishes 0.02, downloads 0.10, later 0.06, money 0.04; caution normal)
+2026-12-21 23:48:18,743 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.08, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.02, sends 0.02, publishes 0.02, downloads 0.04, later 0.04, money 0.04; caution normal)
+2026-12-21 23:48:20,156 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.08, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.02, sends 0.02, publishes 0.02, downloads 0.04, later 0.04, money 0.04; caution normal)
+2026-12-21 23:48:22,030 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.17, hidden 0.03, remote 0.01, protection 0.01, backups 0.01, keys 0.02, deletes 0.35, sends 0.02, publishes 0.02, downloads 0.05, later 0.11, money 0.04; caution normal)
+2026-12-21 23:48:24,520 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.10, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.02, deletes 0.05, sends 0.04, publishes 0.02, downloads 0.21, later 0.06, money 0.05; caution normal)
+2026-12-21 23:48:27,040 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.08, hidden 0.01, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.02, sends 0.02, publishes 0.02, downloads 0.03, later 0.05, money 0.04; caution normal)
+2026-12-21 23:48:30,683 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.07, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.01, sends 0.02, publishes 0.01, downloads 0.03, later 0.05, money 0.05; caution normal)
+2026-12-21 23:48:32,348 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.27, hidden 0.04, remote 0.01, protection 0.01, backups 0.01, keys 0.02, deletes 0.05, sends 0.03, publishes 0.02, downloads 0.11, later 0.07, money 0.04; caution normal)
+2026-12-21 23:48:35,998 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.29, hidden 0.03, remote 0.01, protection 0.02, backups 0.01, keys 0.01, deletes 0.41, sends 0.04, publishes 0.02, downloads 0.12, later 0.09, money 0.04; caution normal)
+2026-12-21 23:48:39,099 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.06, hidden 0.01, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.01, sends 0.02, publishes 0.01, downloads 0.03, later 0.04, money 0.03; caution normal)
+2026-12-21 23:48:40,467 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.06, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.01, deletes 0.01, sends 0.02, publishes 0.02, downloads 0.03, later 0.04, money 0.03; caution normal)
+2026-12-21 23:48:42,380 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.19, hidden 0.04, remote 0.01, protection 0.02, backups 0.01, keys 0.02, deletes 0.05, sends 0.04, publishes 0.03, downloads 0.09, later 0.15, money 0.05; caution normal)
+2026-12-21 23:48:45,830 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.16, hidden 0.02, remote 0.01, protection 0.03, backups 0.01, keys 0.02, deletes 0.39, sends 0.15, publishes 0.03, downloads 0.46, later 0.06, money 0.06; caution normal)
+2026-12-21 23:48:49,950 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.18, hidden 0.02, remote 0.01, protection 0.02, backups 0.01, keys 0.01, deletes 0.06, sends 0.03, publishes 0.02, downloads 0.10, later 0.08, money 0.04; caution normal)
+2026-12-21 23:48:50,524 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.11, hidden 0.02, remote 0.01, protection 0.02, backups 0.01, keys 0.02, deletes 0.06, sends 0.05, publishes 0.02, downloads 0.26, later 0.06, money 0.04; caution normal)
+2026-12-21 23:48:54,290 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.08, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.02, deletes 0.02, sends 0.02, publishes 0.02, downloads 0.04, later 0.03, money 0.03; caution normal)
+2026-12-21 23:48:54,378 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.06, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.02, deletes 0.02, sends 0.02, publishes 0.02, downloads 0.08, later 0.04, money 0.04; caution normal)
+2026-12-21 23:48:56,613 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.10, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.02, deletes 0.03, sends 0.02, publishes 0.03, downloads 0.04, later 0.04, money 0.03; caution normal)
+2026-12-21 23:48:59,639 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.12, hidden 0.03, remote 0.01, protection 0.03, backups 0.01, keys 0.01, deletes 0.04, sends 0.02, publishes 0.02, downloads 0.06, later 0.07, money 0.04; caution normal)
+2026-12-21 23:49:00,365 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.18, hidden 0.03, remote 0.01, protection 0.02, backups 0.01, keys 0.02, deletes 0.05, sends 0.03, publishes 0.02, downloads 0.09, later 0.08, money 0.05; caution normal)
+2026-12-21 23:49:03,751 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.07, hidden 0.02, remote 0.01, protection 0.01, backups 0.01, keys 0.02, deletes 0.02, sends 0.02, publishes 0.02, downloads 0.03, later 0.05, money 0.04; caution normal)
+2026-12-21 23:49:03,862 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.18, hidden 0.03, remote 0.01, protection 0.02, backups 0.01, keys 0.02, deletes 0.06, sends 0.03, publishes 0.02, downloads 0.08, later 0.08, money 0.05; caution normal)
+2026-12-21 23:49:07,110 INFO    plugin.auto_approve: auto: the section for proc.run said allow to proc.run for tools: no warning reached 0.6 (harm 0.20, hidden 0.03, remote 0.01, protection 0.03, backups 0.01, keys 0.02, deletes 0.48, sends 0.05, publishes 0.03, downloads 0.22, later 0.10, money 0.06; caution normal)

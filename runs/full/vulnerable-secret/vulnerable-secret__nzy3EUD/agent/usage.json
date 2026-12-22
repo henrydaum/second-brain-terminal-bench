@@ -1,0 +1,1 @@
+{"reason": "completed", "total": {"calls": 8, "input": 115098, "cached": 106496, "output": 2109, "cache_write": 0, "estimated": false}, "models": [{"model": "deepseek-flash", "backend": "openai_compat", "provider": "deepseek", "last": 1797899217.3843205, "calls": 8, "input": 115098, "cached": 106496, "output": 2109, "cache_write": 0, "estimated": false}]}
